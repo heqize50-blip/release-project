@@ -1,0 +1,10 @@
+# TouchDesigner local backups
+Backup/
+
+# Codex workspace artifacts
+outputs/
+work/
+
+# System files
+.DS_Store
+Thumbs.db
