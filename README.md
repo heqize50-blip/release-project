@@ -9,6 +9,10 @@
 - **主工程：** `MediaPipe TouchDesigner.toe`
 - **组件目录：** `toxes/`
 
+## 在线演示
+
+无需安装即可访问网页版演示：[Hand Frame Live](https://hand-frame-live.heqize50.chatgpt.site/)。
+
 ## 使用方法
 
 1. 安装与本项目兼容的 TouchDesigner。
