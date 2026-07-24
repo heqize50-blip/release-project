@@ -13,6 +13,17 @@
 
 无需安装即可访问网页版演示：[Hand Frame Live](https://hand-frame-live.heqize50.chatgpt.site/)。
 
+## 下载项目
+
+在 GitHub 项目页面点击 **Code**，选择 **Download ZIP** 下载并解压。
+
+如果使用 Git 下载，请先安装 Git LFS，再运行：
+
+```powershell
+git lfs install
+git clone https://github.com/heqize50-blip/release-project.git
+```
+
 ## 使用方法
 
 1. 安装与本项目兼容的 TouchDesigner。
